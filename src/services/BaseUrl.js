@@ -1,0 +1,1 @@
+export const BaseUrl = "https://resumebuilder-be-dlbw.onrender.com";
